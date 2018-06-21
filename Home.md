@@ -16,7 +16,12 @@
 
    * [InternalStandard Operating Procedures (SOPs)](https/github/krayome/portfolio/wiki/#internal-standard-operating-procedures)
 
-## Statement of Purpose
+## Writing philosophy
+To write good documentation, a technical writer needs to be thoughtful and organized with strong attention to detail and outstanding communication skills. 
+
+Technical documentation, whether it’s for code, internal standard operating procedures, or end-users, should be clear, concise, and easy to navigate. Documentation should be logically organized so that it’s easy for everyone to find the exact information they need. Formatting should make the document a pleasure to use without being distracting. Content should be presented in a logical order and balance clarity with brevity. 
+
+A deep understanding of the content and audience is crucial to developing good documentation - knowing what information to include for a given audience is just as important as knowing what to leave out. 
 ## Technical Writing Skills
 ### 
 ## Technical Programs
